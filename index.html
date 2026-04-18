@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Céu de Prata</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg, #06152c, #0c2447);
+      color: #fff;
+      line-height: 1.5;
+    }
+    header {
+      padding: 24px 20px;
+      text-align: center;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+      background: rgba(0,0,0,0.15);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(8px);
+    }
+    header h1 {
+      font-size: 32px;
+      letter-spacing: 3px;
+    }
+    header p {
+      color: #d7e4ff;
+      margin-top: 8px;
+    }
+    .hero {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 60px 20px 30px;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 14px;
+    }
+    .hero p {
+      max-width: 700px;
+      margin: 0 auto 24px;
+      color: #d7e4ff;
+      font-size: 18px;
+    }
+    .hero .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      background: white;
+      color: #0c2447;
+      text-decoration: none;
+      border-radius: 999px;
+      font-weight: bold;
+    }
+    .section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    .section h3 {
+      font-size: 30px;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+    .card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      display: block;
+    }
+    .card-content {
+      padding: 18px;
+    }
+    .card h4 {
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+    .card p {
+      color: #d7e4ff;
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 14px;
+    }
+    .buy-btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: white;
+      color: #0c2447;
+      text-decoration: none;
+      padding: 12px;
+      border-radius: 999px;
+      font-weight: bold;
+    }
+    .about, .contact {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 24px;
+      padding: 28px;
+      text-align: center;
+    }
+    .about p, .contact p {
+      color: #d7e4ff;
+      max-width: 750px;
+      margin: 10px auto 0;
+    }
+    footer {
+      text-align: center;
+      padding: 28px 20px 40px;
+      color: #d7e4ff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CÉU DE PRATA</h1>
+    <p>Prata 925, banhadas e relógios</p>
+  </header>
+
+  <section class="hero">
+    <h2>Joias que elevam seu estilo</h2>
+    <p>Uma vitrine online elegante para destacar as peças da Céu de Prata com charme, brilho e sofisticação.</p>
+    <a class="btn" href="#colecao">Ver coleção</a>
+  </section>
+
+  <section class="section" id="colecao">
+    <h3>Peças em destaque</h3>
+    <div class="products">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=80" alt="Colar coração" />
+        <div class="card-content">
+          <h4>Colar Coração Luxo</h4>
+          <p>Peça delicada e elegante para ocasiões especiais.</p>
+          <div class="price">R$ X</div>
+          <a class="buy-btn" href="#">Adicionar ao carrinho</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=80" alt="Colar cruz" />
+        <div class="card-content">
+          <h4>Colar Cruz Cravejada</h4>
+          <p>Um símbolo de fé com brilho sofisticado.</p>
+          <div class="price">R$ X</div>
+          <a class="buy-btn" href="#">Adicionar ao carrinho</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80" alt="Conjunto coração" />
+        <div class="card-content">
+          <h4>Conjunto Coração Red</h4>
+          <p>Conjunto delicado com visual romântico e marcante.</p>
+          <div class="price">R$ X</div>
+          <a class="buy-btn" href="#">Adicionar ao carrinho</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=80" alt="Colar estrela" />
+        <div class="card-content">
+          <h4>Colar Estrela Elegance</h4>
+          <p>Leve, moderno e perfeito para iluminar o look.</p>
+          <div class="price">R$ X</div>
+          <a class="buy-btn" href="#">Adicionar ao carrinho</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="about">
+      <h3>Sobre a Céu de Prata</h3>
+      <p>A Céu de Prata reúne peças que elevam o estilo com elegância, delicadeza e brilho. Nossa proposta é oferecer joias e acessórios que transmitam beleza e personalidade em cada detalhe.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="contact">
+      <h3>Contato</h3>
+      <p>Instagram: @ceudeprata__</p>
+      <p>Em breve: carrinho completo, pagamento online e mais produtos.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Céu de Prata. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
